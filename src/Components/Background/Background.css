@@ -1,0 +1,30 @@
+.background{
+
+    width:100vw;
+
+    height:100vh;
+
+    position:fixed;
+
+    inset:0;
+
+    object-fit:cover;
+
+    z-index:-2;
+}
+
+.fade-in{
+
+    animation:fadeIn .5s;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
