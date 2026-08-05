@@ -1,16 +1,47 @@
-# React + Vite
+# ⚡ EV-olution
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Electric Vehicle Showcase Website** built using **React.js**. The project offers an engaging user experience with interactive navigation, reusable components, and a clean, responsive interface for exploring electric vehicles and their innovative features.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🏠 Interactive Home Page
+- 🚗 Electric Vehicle Features Showcase
+- 🖼️ Vehicle Gallery
+- ℹ️ About Page
+- 📞 Contact Page
+- 🎥 Background Video & Image Slider
+- ⚡ Smooth Page Navigation
+- 📱 Fully Responsive Design
+- 🎨 Modern UI with CSS Animations
+- ♻️ Reusable React Components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- React Router DOM
+- Vite
+
+---
+
+## 🎯 Project Objective
+
+The objective of this project is to design and develop a modern Electric Vehicle showcase website that demonstrates responsive web design, component-based architecture, and an intuitive user interface using React.js.
+
+---
+
+## 📚 Key Concepts Used
+
+- React Components
+- React Router
+- useState Hook
+- useEffect Hook
+- Responsive Web Design
+- CSS Animations
+- Component Reusability
